@@ -1,4 +1,3 @@
-<h1>Privacy Policy for Baby Sheep</h1>
 
 <p>At Baby Sheep Repo, accessible from https://github.com/fortesp/babysheep, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by Baby Sheep Repo and how we use it.</p>
 
